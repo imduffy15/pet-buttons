@@ -4,6 +4,11 @@ Transform ordinary dog training buttons into smart home triggers! This project m
 
 Perfect for creating a "walkies button" that your dog can press to notify you it's time for a walk, or any other smart home automation you can imagine.
 
+## Demo
+
+![Demo Video](images/demo.MOV)
+*Watch the button in action - demonstrates both the original audio functionality and the RF transmission*
+
 ## Features
 
 - **Preserves original functionality** - Dog training button still records and plays audio
@@ -35,6 +40,16 @@ Perfect for creating a "walkies button" that your dog can press to notify you it
 - **Portisch Firmware** - [RF-Bridge-EFM8BB1](https://github.com/Portisch/RF-Bridge-EFM8BB1)
 
 ## Wiring Diagram
+
+### Installation Photos
+
+The following images show the actual installation inside the dog training button:
+
+![Wiring Installation - View 1](images/wiring.JPG)
+*ATtiny85 and SYN115 transmitter module installed inside the dog button housing*
+
+![Wiring Installation - View 2](images/wiring_2.JPG)
+*Close-up view showing the wiring connections and component placement*
 
 ### ATtiny85 Pin Configuration
 
